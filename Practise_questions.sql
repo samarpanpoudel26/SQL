@@ -1,4 +1,3 @@
-#Excercise questions from codebasics course
 use moviesdb;
 
 # Print all movie titles and release year for all Marvel Studios movies.
